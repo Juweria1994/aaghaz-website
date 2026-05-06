@@ -2,43 +2,112 @@ import Link from "next/link";
 
 export default function ClassesPage() {
   return (
-    <div className="min-h-screen bg-[#F5E8D8] text-black px-6 py-10">
-      <div className="max-w-5xl mx-auto">
-
-        <Link href="/" className="text-orange-500 font-semibold">
-          ← Back to Home
+    <main className="min-h-screen bg-[#F5E8D8] text-black px-6 py-8">
+      <header className="flex justify-between items-center">
+        <Link href="/">
+          <img src="/aaghaz-logo.png" alt="AAGHAZ Logo" className="w-40" />
         </Link>
 
-        <h1 className="text-4xl font-bold mt-6 text-center">Regular Classes</h1>
-        <p className="text-center text-slate-700 mt-3">
-          Choose the right age group for your child
+        <Link
+          href="/"
+          className="bg-white text-black px-5 py-2 rounded-full text-sm font-bold shadow-sm"
+        >
+          Back Home
+        </Link>
+      </header>
+
+      <section className="max-w-6xl mx-auto py-14 text-center">
+        <p className="text-orange-500 font-bold uppercase tracking-wider">
+          Regular Urdu Classes
         </p>
 
-        <div className="grid md:grid-cols-3 gap-6 mt-10">
+        <h1 className="mt-4 text-4xl md:text-6xl font-extrabold leading-tight">
+          Choose the right program for your learner
+        </h1>
 
-          <Link href="/classes/4-6">
-            <div className="bg-white p-6 rounded-3xl shadow text-center hover:shadow-md transition">
-              <h3 className="text-xl font-bold">Little Learners</h3>
-              <p className="text-sm mt-2">Ages 4 to 6</p>
-            </div>
+        <p className="mt-5 text-lg text-slate-700 max-w-2xl mx-auto leading-8">
+          Age based Urdu classes designed to build speaking confidence first,
+          then gradually support reading, writing, and deeper understanding.
+        </p>
+
+        <div className="mt-12 grid md:grid-cols-4 gap-6">
+          <Link
+            href="/classes/4-6"
+            className="bg-white rounded-3xl shadow-md p-5 hover:shadow-xl transition block"
+          >
+            <img
+              src="/images/little-learners.png"
+              alt="Little Learners"
+              className="w-full rounded-2xl mb-5"
+            />
+
+            <p className="text-orange-500 font-bold">Ages 4 to 6</p>
+            <h2 className="mt-2 text-xl font-extrabold">Little Learners</h2>
+
+            <p className="mt-3 text-sm text-slate-600 leading-6">
+              Fun exposure to Urdu through sounds, poems, stories, and movement.
+            </p>
           </Link>
 
-          <Link href="/classes/7-10">
-            <div className="bg-white p-6 rounded-3xl shadow text-center hover:shadow-md transition">
-              <h3 className="text-xl font-bold">Growing Speakers</h3>
-              <p className="text-sm mt-2">Ages 7 to 10</p>
-            </div>
+          <Link
+            href="/classes/7-10"
+            className="bg-white rounded-3xl shadow-md p-5 hover:shadow-xl transition block"
+          >
+            <img
+              src="/images/growing-speakers.png"
+              alt="Growing Speakers"
+              className="w-full rounded-2xl mb-5"
+            />
+
+            <p className="text-orange-500 font-bold">Ages 7 to 10</p>
+            <h2 className="mt-2 text-xl font-extrabold">Growing Speakers</h2>
+
+            <p className="mt-3 text-sm text-slate-600 leading-6">
+              Speaking focused lessons with sentence building, role play, and storytelling.
+            </p>
           </Link>
 
-          <Link href="/classes/11-14">
-            <div className="bg-white p-6 rounded-3xl shadow text-center hover:shadow-md transition">
-              <h3 className="text-xl font-bold">Confident Communicators</h3>
-              <p className="text-sm mt-2">Ages 11 to 14</p>
-            </div>
+          <Link
+            href="/classes/11-14"
+            className="bg-white rounded-3xl shadow-md p-5 hover:shadow-xl transition block"
+          >
+            <img
+              src="/images/confident-communicators.png"
+              alt="Confident Communicators"
+              className="w-full rounded-2xl mb-5"
+            />
+
+            <p className="text-orange-500 font-bold">Ages 11 to 14</p>
+            <h2 className="mt-2 text-xl font-extrabold">
+              Confident Communicators
+            </h2>
+
+            <p className="mt-3 text-sm text-slate-600 leading-6">
+              Structured speaking with early reading, writing, and comprehension.
+            </p>
           </Link>
 
+          <Link
+            href="/classes/advanced"
+            className="bg-[#fff7ef] border-2 border-orange-300 rounded-3xl shadow-md p-5 hover:shadow-xl transition block"
+          >
+            <img
+              src="/images/advanced-program.png"
+              alt="Advanced Urdu Program"
+              className="w-full rounded-2xl mb-5"
+            />
+
+            <p className="text-orange-500 font-bold">Teens & Adults</p>
+            <h2 className="mt-2 text-xl font-extrabold">
+              Advanced Urdu Program
+            </h2>
+
+            <p className="mt-3 text-sm text-slate-600 leading-6">
+              A premium structured program for reading, writing, comprehension, and fluency.
+            </p>
+          </Link>
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
   );
 }
